@@ -3,7 +3,7 @@
 This Tableau dashboard provides an interactive visualization of [your dataset/business problem], helping users explore and analyze key insights through charts, graphs, and filters. It aims to make data-driven decision-making easier by presenting complex data in a simple, visual format.
 
 🔹 Data Source
-Dataset: [e.g., Amazon Sales Report / Netflix Movies Data / Clothing Store Sales Data]
+Dataset: [Amazon Sales Report]
 
 Format: Excel/CSV/Database
 Collected from: [Internship dataset]
